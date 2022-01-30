@@ -49,7 +49,8 @@ SRC	=	my_printf/lib/my/my_compute_power_rec.c	\
 		my_printf/count_arguments.c	\
 		my_printf/binary.c
 
-PROG =	minishell_1.c
+PROG =	prog_executer.c	\
+		cmd_interpreter.c
 
 MAIN	=	mysh
 
